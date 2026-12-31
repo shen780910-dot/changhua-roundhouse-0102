@@ -411,7 +411,7 @@ button.map-place-name:not(:disabled):hover .map-name-text { text-decoration: und
   const filterBar = document.getElementById('map-filters');
   const results = document.getElementById('map-results');
   const empty = document.getElementById('map-empty');
-  const storageKey = 'changhua0102.selected.v3';
+  const storageKey = 'changhua0102.selected.v4';
   const activeCategories = new Set();
   const rows = new Map();
   let map;
@@ -434,7 +434,7 @@ button.map-place-name:not(:disabled):hover .map-name-text { text-decoration: und
     } catch {
       // Use the defaults if storage is unavailable or malformed.
     }
-    return new Set([...locatable.values()].filter(point => point.cat === '行程' || point.cat === '停車'));
+    return new Set([...locatable.values()].filter(point => point.cat === '行程'));
   }
 
   function element(tag, className, label) {
@@ -727,7 +727,7 @@ button.map-place-name:not(:disabled):hover .map-name-text { text-decoration: und
 </script>
 
 <section class="schedule">
-<footer>手繪示意非實際線形。餐廳未訂位。推薦店家整理自 Threads 留言，地址、營業時間、1/2 是否營業多數未查。</footer>
+<footer>手繪示意非實際線形。私房菜已訂位 12:00。推薦店家整理自 Threads 留言，地址、營業時間、1/2 是否營業多數未查。</footer>
 </section>
 </main>
 </body>
